@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사서샘과 함께하는 그림책 여행 - Activity Sheet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <header class="main-header">
+        <div class="container">
+            <h1>🎨 사서샘과 함께하는 그림책 여행</h1>
+            <p>데이터로 숨 쉬는 나만의 이야기</p>
+        </div>
+    </header>
+
+    <main class="container app-layout">
+        <section class="activity-sheet" id="activity-sheet">
+            <div class="sheet-header">
+                <input type="text" id="student-name" placeholder="이름을 입력하세요" class="name-input">
+                <div class="date-display" id="current-date"></div>
+            </div>
+
+            <div id="activity-container" class="cards-grid">
+                <!-- Cards will be injected here by JS -->
+            </div>
+
+            <div class="actions">
+                <button id="btn-save" class="btn btn-primary">💾 기록 저장하기</button>
+                <button id="btn-print" class="btn btn-secondary">🖨️ 활동지 출력</button>
+                <button id="btn-clear" class="btn btn-danger">🔄 새로 쓰기</button>
+            </div>
+        </section>
+
+        <aside class="history-panel">
+            <h2>📜 나의 활동 기록</h2>
+            <ul id="history-list" class="history-list">
+                <!-- History items will be injected here -->
+            </ul>
+        </aside>
+    </main>
+
+    <div id="toast" class="toast hidden">저장되었습니다!</div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
